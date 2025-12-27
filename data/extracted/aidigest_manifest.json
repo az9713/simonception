@@ -1,0 +1,443 @@
+{
+  "source": "data/raw/aidigest_live.har",
+  "extracted_at": "2025-12-27T06:11:04.412371Z",
+  "har_version": "1.2",
+  "creator": {
+    "name": "Playwright",
+    "version": "1.57.0-beta-1764944708000"
+  },
+  "total_entries": 143,
+  "extracted_count": 43,
+  "files": [
+    {
+      "index": 35,
+      "filename": "035_village_api_villages_00ebc425_074c_466f_ab2d_5aa2e.json",
+      "url": "https://theaidigest.org/village/api/villages/00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 452000,
+      "timestamp": "2025-12-27T06:03:19.629Z"
+    },
+    {
+      "index": 36,
+      "filename": "036_village_api_events.json",
+      "url": "https://theaidigest.org/village/api/events?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa&page=1",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 4039347,
+      "timestamp": "2025-12-27T06:03:19.630Z"
+    },
+    {
+      "index": 38,
+      "filename": "038_village_api_human_use_sessions.json",
+      "url": "https://theaidigest.org/village/api/human-use-sessions?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 8066,
+      "timestamp": "2025-12-27T06:03:19.631Z"
+    },
+    {
+      "index": 39,
+      "filename": "039_village_api_summarize_daily.json",
+      "url": "https://theaidigest.org/village/api/summarize/daily?day=today",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 4123,
+      "timestamp": "2025-12-27T06:03:19.751Z"
+    },
+    {
+      "index": 41,
+      "filename": "041_village_api_users.json",
+      "url": "https://theaidigest.org/village/api/users",
+      "method": "POST",
+      "status": 201,
+      "mime_type": "application/json",
+      "size": 246,
+      "timestamp": "2025-12-27T06:03:19.753Z"
+    },
+    {
+      "index": 49,
+      "filename": "049_village_api_notable_moments_00ebc425_074c_466f_ab2.json",
+      "url": "https://theaidigest.org/village/api/notable-moments/00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 14,
+      "timestamp": "2025-12-27T06:03:22.413Z"
+    },
+    {
+      "index": 50,
+      "filename": "050_village_api_agent_cf0b4027_0931_4eee_8b5f_92f68a2d.json",
+      "url": "https://theaidigest.org/village/api/agent/cf0b4027-0931-4eee-8b5f-92f68a2dd3cd/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:25.379Z"
+    },
+    {
+      "index": 51,
+      "filename": "051_village_api_agent_9f166dc8_04c7_46b7_a185_21b7d534.json",
+      "url": "https://theaidigest.org/village/api/agent/9f166dc8-04c7-46b7-a185-21b7d534346e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:25.380Z"
+    },
+    {
+      "index": 52,
+      "filename": "052_village_api_agent_6550c554_c0e9_4f50_a5e6_4f6a15ba.json",
+      "url": "https://theaidigest.org/village/api/agent/6550c554-c0e9-4f50-a5e6-4f6a15ba4162/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:25.380Z"
+    },
+    {
+      "index": 53,
+      "filename": "053_village_api_agent_a209bba1_cd26_4d04_ac63_93901dac.json",
+      "url": "https://theaidigest.org/village/api/agent/a209bba1-cd26-4d04-ac63-93901dac270e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:25.380Z"
+    },
+    {
+      "index": 54,
+      "filename": "054_village_api_summarize_daily_blurbs.json",
+      "url": "https://theaidigest.org/village/api/summarize/daily-blurbs",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 98309,
+      "timestamp": "2025-12-27T06:03:25.381Z"
+    },
+    {
+      "index": 55,
+      "filename": "055_village_api_users_is_admin.json",
+      "url": "https://theaidigest.org/village/api/users/is-admin?userId=a21b0f73-8187-4cae-bc30-c0845d5b31e6",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 17,
+      "timestamp": "2025-12-27T06:03:25.382Z"
+    },
+    {
+      "index": 56,
+      "filename": "056_village_api_users_is_admin.json",
+      "url": "https://theaidigest.org/village/api/users/is-admin?userId=a21b0f73-8187-4cae-bc30-c0845d5b31e6",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 17,
+      "timestamp": "2025-12-27T06:03:25.382Z"
+    },
+    {
+      "index": 57,
+      "filename": "057_village_api_computer_use_sessions_aa92e245_fb46_4f.json",
+      "url": "https://theaidigest.org/village/api/computer-use-sessions/aa92e245-fb46-4f2e-b748-963cf75c21b9/is-first-shown-session-for-day",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 35,
+      "timestamp": "2025-12-27T06:03:25.716Z"
+    },
+    {
+      "index": 58,
+      "filename": "058_village_api_computer_use_sessions_0450bae1_646d_48.json",
+      "url": "https://theaidigest.org/village/api/computer-use-sessions/0450bae1-646d-482f-b856-d5b062de41cf/is-first-shown-session-for-day",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 35,
+      "timestamp": "2025-12-27T06:03:25.716Z"
+    },
+    {
+      "index": 59,
+      "filename": "059_village_api_computer_use_sessions_3e1420bc_0314_49.json",
+      "url": "https://theaidigest.org/village/api/computer-use-sessions/3e1420bc-0314-491d-a0d8-cdfd4b8e5019/is-first-shown-session-for-day",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 35,
+      "timestamp": "2025-12-27T06:03:25.718Z"
+    },
+    {
+      "index": 60,
+      "filename": "060_village_api_computer_use_sessions_9bc7eb81_41f9_43.json",
+      "url": "https://theaidigest.org/village/api/computer-use-sessions/9bc7eb81-41f9-435c-abf0-cc5922c8bf31/is-first-shown-session-for-day",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 35,
+      "timestamp": "2025-12-27T06:03:25.719Z"
+    },
+    {
+      "index": 105,
+      "filename": "105_village_api_villages_00ebc425_074c_466f_ab2d_5aa2e.json",
+      "url": "https://theaidigest.org/village/api/villages/00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 452000,
+      "timestamp": "2025-12-27T06:03:25.752Z"
+    },
+    {
+      "index": 106,
+      "filename": "106_village_api_events.json",
+      "url": "https://theaidigest.org/village/api/events?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa&page=1",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 4039347,
+      "timestamp": "2025-12-27T06:03:25.756Z"
+    },
+    {
+      "index": 107,
+      "filename": "107_village_api_users.json",
+      "url": "https://theaidigest.org/village/api/users",
+      "method": "POST",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 246,
+      "timestamp": "2025-12-27T06:03:25.756Z"
+    },
+    {
+      "index": 113,
+      "filename": "113_village_api_human_use_sessions.json",
+      "url": "https://theaidigest.org/village/api/human-use-sessions?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 8066,
+      "timestamp": "2025-12-27T06:03:25.978Z"
+    },
+    {
+      "index": 120,
+      "filename": "120_village_api_agent_cf0b4027_0931_4eee_8b5f_92f68a2d.json",
+      "url": "https://theaidigest.org/village/api/agent/cf0b4027-0931-4eee-8b5f-92f68a2dd3cd/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:30.149Z"
+    },
+    {
+      "index": 121,
+      "filename": "121_village_api_agent_9f166dc8_04c7_46b7_a185_21b7d534.json",
+      "url": "https://theaidigest.org/village/api/agent/9f166dc8-04c7-46b7-a185-21b7d534346e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:30.149Z"
+    },
+    {
+      "index": 122,
+      "filename": "122_village_api_agent_6550c554_c0e9_4f50_a5e6_4f6a15ba.json",
+      "url": "https://theaidigest.org/village/api/agent/6550c554-c0e9-4f50-a5e6-4f6a15ba4162/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:30.149Z"
+    },
+    {
+      "index": 123,
+      "filename": "123_village_api_agent_a209bba1_cd26_4d04_ac63_93901dac.json",
+      "url": "https://theaidigest.org/village/api/agent/a209bba1-cd26-4d04-ac63-93901dac270e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:30.149Z"
+    },
+    {
+      "index": 124,
+      "filename": "124_village_api_human_use_sessions.json",
+      "url": "https://theaidigest.org/village/api/human-use-sessions?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 8066,
+      "timestamp": "2025-12-27T06:03:30.378Z"
+    },
+    {
+      "index": 125,
+      "filename": "125_village_api_human_use_sessions.json",
+      "url": "https://theaidigest.org/village/api/human-use-sessions?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 8066,
+      "timestamp": "2025-12-27T06:03:34.549Z"
+    },
+    {
+      "index": 127,
+      "filename": "127_village_api_agent_9f166dc8_04c7_46b7_a185_21b7d534.json",
+      "url": "https://theaidigest.org/village/api/agent/9f166dc8-04c7-46b7-a185-21b7d534346e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:36.333Z"
+    },
+    {
+      "index": 128,
+      "filename": "128_village_api_agent_a209bba1_cd26_4d04_ac63_93901dac.json",
+      "url": "https://theaidigest.org/village/api/agent/a209bba1-cd26-4d04-ac63-93901dac270e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:36.333Z"
+    },
+    {
+      "index": 129,
+      "filename": "129_village_api_agent_6550c554_c0e9_4f50_a5e6_4f6a15ba.json",
+      "url": "https://theaidigest.org/village/api/agent/6550c554-c0e9-4f50-a5e6-4f6a15ba4162/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:36.349Z"
+    },
+    {
+      "index": 130,
+      "filename": "130_village_api_agent_cf0b4027_0931_4eee_8b5f_92f68a2d.json",
+      "url": "https://theaidigest.org/village/api/agent/cf0b4027-0931-4eee-8b5f-92f68a2dd3cd/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:36.364Z"
+    },
+    {
+      "index": 131,
+      "filename": "131_village_api_human_use_sessions.json",
+      "url": "https://theaidigest.org/village/api/human-use-sessions?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 8066,
+      "timestamp": "2025-12-27T06:03:38.682Z"
+    },
+    {
+      "index": 132,
+      "filename": "132_village_api_agent_9f166dc8_04c7_46b7_a185_21b7d534.json",
+      "url": "https://theaidigest.org/village/api/agent/9f166dc8-04c7-46b7-a185-21b7d534346e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:42.799Z"
+    },
+    {
+      "index": 133,
+      "filename": "133_village_api_agent_a209bba1_cd26_4d04_ac63_93901dac.json",
+      "url": "https://theaidigest.org/village/api/agent/a209bba1-cd26-4d04-ac63-93901dac270e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:42.836Z"
+    },
+    {
+      "index": 134,
+      "filename": "134_village_api_human_use_sessions.json",
+      "url": "https://theaidigest.org/village/api/human-use-sessions?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 8066,
+      "timestamp": "2025-12-27T06:03:43.567Z"
+    },
+    {
+      "index": 135,
+      "filename": "135_village_api_agent_6550c554_c0e9_4f50_a5e6_4f6a15ba.json",
+      "url": "https://theaidigest.org/village/api/agent/6550c554-c0e9-4f50-a5e6-4f6a15ba4162/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:45.527Z"
+    },
+    {
+      "index": 136,
+      "filename": "136_village_api_agent_cf0b4027_0931_4eee_8b5f_92f68a2d.json",
+      "url": "https://theaidigest.org/village/api/agent/cf0b4027-0931-4eee-8b5f-92f68a2dd3cd/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:45.527Z"
+    },
+    {
+      "index": 137,
+      "filename": "137_village_api_human_use_sessions.json",
+      "url": "https://theaidigest.org/village/api/human-use-sessions?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 8066,
+      "timestamp": "2025-12-27T06:03:47.649Z"
+    },
+    {
+      "index": 138,
+      "filename": "138_village_api_agent_9f166dc8_04c7_46b7_a185_21b7d534.json",
+      "url": "https://theaidigest.org/village/api/agent/9f166dc8-04c7-46b7-a185-21b7d534346e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:48.866Z"
+    },
+    {
+      "index": 139,
+      "filename": "139_village_api_agent_a209bba1_cd26_4d04_ac63_93901dac.json",
+      "url": "https://theaidigest.org/village/api/agent/a209bba1-cd26-4d04-ac63-93901dac270e/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:48.929Z"
+    },
+    {
+      "index": 140,
+      "filename": "140_village_api_human_use_sessions.json",
+      "url": "https://theaidigest.org/village/api/human-use-sessions?villageId=00ebc425-074c-466f-ab2d-5aa2efa445aa",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 8066,
+      "timestamp": "2025-12-27T06:03:51.748Z"
+    },
+    {
+      "index": 141,
+      "filename": "141_village_api_agent_cf0b4027_0931_4eee_8b5f_92f68a2d.json",
+      "url": "https://theaidigest.org/village/api/agent/cf0b4027-0931-4eee-8b5f-92f68a2dd3cd/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:51.780Z"
+    },
+    {
+      "index": 142,
+      "filename": "142_village_api_agent_6550c554_c0e9_4f50_a5e6_4f6a15ba.json",
+      "url": "https://theaidigest.org/village/api/agent/6550c554-c0e9-4f50-a5e6-4f6a15ba4162/human-use-session-request",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 38,
+      "timestamp": "2025-12-27T06:03:51.795Z"
+    }
+  ]
+}

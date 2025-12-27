@@ -1,0 +1,15 @@
+# Requirements for Simon Willison's Digital Forensics Workflow Recreation
+#
+# Core scripts (extract_har.py, search_events.py, timeline_to_markdown.py)
+# use only Python standard library - no dependencies required.
+#
+# The HAR capture script (capture_har.py) requires Playwright:
+
+# For HAR capture functionality (optional)
+playwright>=1.40.0
+
+# After installing, you must also install browser binaries:
+#   playwright install chromium
+#
+# Or install all browsers:
+#   playwright install

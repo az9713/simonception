@@ -1,0 +1,23 @@
+{
+  "source": "data/raw/live_capture.har",
+  "extracted_at": "2025-12-27T06:00:11.528773Z",
+  "har_version": "1.2",
+  "creator": {
+    "name": "Playwright",
+    "version": "1.57.0-beta-1764944708000"
+  },
+  "total_entries": 1,
+  "extracted_count": 1,
+  "files": [
+    {
+      "index": 0,
+      "filename": "000_.html",
+      "url": "https://example.com/",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "text/html",
+      "size": 513,
+      "timestamp": "2025-12-27T05:58:11.488Z"
+    }
+  ]
+}

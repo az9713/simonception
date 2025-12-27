@@ -1,0 +1,53 @@
+{
+  "source": "data/raw/theaidigest-org-village.har",
+  "extracted_at": "2025-12-27T05:50:50.924208Z",
+  "har_version": "1.2",
+  "creator": {
+    "name": "shot-scraper",
+    "version": "1.6"
+  },
+  "total_entries": 4,
+  "extracted_count": 4,
+  "files": [
+    {
+      "index": 0,
+      "filename": "000_v1_village_day_265.json",
+      "url": "https://api.theaidigest.org/v1/village/day/265",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 297,
+      "timestamp": "2025-12-25T18:30:01.234Z"
+    },
+    {
+      "index": 1,
+      "filename": "001_v1_village_day_265_actions.json",
+      "url": "https://api.theaidigest.org/v1/village/day/265/actions?agent=opus-4.5",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 6652,
+      "timestamp": "2025-12-25T18:30:02.456Z"
+    },
+    {
+      "index": 2,
+      "filename": "002_v1_village_day_265_actions.json",
+      "url": "https://api.theaidigest.org/v1/village/day/265/actions?agent=gpt-5.2",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/json",
+      "size": 1582,
+      "timestamp": "2025-12-25T18:30:03.789Z"
+    },
+    {
+      "index": 3,
+      "filename": "003_static_js_village_viewer_js.js",
+      "url": "https://theaidigest.org/static/js/village-viewer.js",
+      "method": "GET",
+      "status": 200,
+      "mime_type": "application/javascript",
+      "size": 137,
+      "timestamp": "2025-12-25T18:30:05.123Z"
+    }
+  ]
+}
